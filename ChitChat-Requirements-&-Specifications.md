@@ -19,6 +19,7 @@ What changes are required to solve this problem and achieve the project goals?
 **What are the high-level architectural requirements?**
 
 Diagrams can be very helpful here.
+The web/mobile design should look something like the [one here](https://preview.themeforest.net/item/workwise-the-freelancer-and-social-networking-html-template/full_screen_preview/21647879?_ga=2.197470575.1348433003.1713961217-1494227069.1690535915)
 
 1) Python backend
 
